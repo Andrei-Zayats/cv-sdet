@@ -8,7 +8,7 @@
 🔗 [GitHub](https://github.com/Andrei-Zayats)  
 🔗 [Website](https://andrei-zayats.github.io/cv-sdet/)
 
-[📄 Download CV](SDET_Andrei_Zayats.zip){ .md-button .md-button--primary }
+[📄 Download CV](SDET_Andrei_Zayats.pdf){ .md-button .md-button--primary }
 
 ## 🎯 Desired Roles  
 

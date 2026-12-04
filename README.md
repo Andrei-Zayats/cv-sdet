@@ -19,6 +19,12 @@ python -m pip install -r requirements.txt
 mkdocs serve
 ```
 
+Or preview with Docker:
+
+```bash
+docker compose up
+```
+
 Open http://127.0.0.1:8000/.
 
 ## Repository traffic

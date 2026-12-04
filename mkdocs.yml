@@ -1,8 +1,12 @@
 site_name: SDET Andrei Zayats
+site_description: CV and portfolio of Andrei Zayats — SDET, Automation QA, and Performance Testing Engineer.
+site_author: Andrei Zayats
 site_url: https://andrei-zayats.github.io/cv-sdet/
 
 repo_url: https://github.com/Andrei-Zayats/cv-sdet
 repo_name: cv-sdet
+
+copyright: Copyright &copy; 2025-2026 Andrei Zayats
 
 extra_css:
   - stylesheets/extra.css
@@ -16,11 +20,22 @@ theme:
   font:
     text: Inter
   icon:
-    logo: material/home-assistant
+    logo: material/file-account
   palette:
-    scheme: default
-    primary: teal
-    accent: teal
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
   features:
     - navigation.instant
     - navigation.instant.progress
@@ -30,8 +45,21 @@ theme:
     - navigation.top
     - search.suggest
     - search.highlight
-  plugins:
-    - search
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Andrei-Zayats
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/andrei-zayats-5a9a5b139/
+      name: LinkedIn
+    - icon: fontawesome/solid/envelope
+      link: mailto:andrei_zayats@outlook.com
+      name: Email
 
 nav:
   - Profile: index.md
