@@ -5,52 +5,52 @@
 📧 andrei_zayats@outlook.com  
 📄 **Job Type**: Employment Contract (UoP)  
 🔗 [LinkedIn](https://www.linkedin.com/in/andrei-zayats-5a9a5b139/)  
-🔗 [GitHub](https://github.com/Andrei-Zayats)  
-🔗 [Website](https://andrei-zayats.github.io/cv-sdet/)
+🔗 [GitHub](https://github.com/Andrei-Zayats)
 
 [📄 Download CV](SDET_Andrei_Zayats.pdf){ .md-button .md-button--primary }
 
-## 🎯 Desired Roles  
+## 🎯 Desired Roles
 
 - Automation Quality Assurance (AQA)
 - Software Development Engineer in Test (SDET)
 - Performance Testing Engineer
-- Manual Quality Assurance (QA)  
+- Manual Quality Assurance (QA)
 
-## 💡 **Summary**
+## 💡 Summary
 
-Software Development Engineer in Test (SDET) with over 7 years of experience in both automated and manual testing, focusing on UI, API, and performance testing. Strong expertise in QA/QC, CI/CD integration, and performance analysis. Solid background in the software development (SDLC) and software testing (STLC) life cycles.  
-Good knowledge of Windows and Linux operating systems and experienced with containerization and cloud platforms.  
-Team player with strong communication skills. Familiar with Agile practices and methodologies. Self-motivated and business-oriented, with strong analytical and problem-solving abilities.  
+Software Development Engineer in Test (SDET) and QA Automation Engineer with **over 8 years of experience** across automated, manual, and performance testing in **FinTech** and **E-commerce** domains. Strong expertise in UI, API, and load/endurance testing, CI/CD test integration, and performance analysis across the full SDLC and STLC.
 
-## 🛠 **Skills**
+Experienced in **AI-assisted QA workflows**—building custom AI agents and applying AI tools to accelerate test case design, manual and exploratory testing, and automated test development. Solid background in Linux and Windows environments, containerization, and cloud platforms (Azure, AWS).
 
-**Languages**: JavaScript, C#  
-**Testing Types**: Functional/Non-functional, Automated/Manual, UI, API, Load, Endurance/Soak  
-**Automation Tools**: NUnit, Selenium WebDriver, Mocha, Jest, Chai, Cypress, Postman, Newman, Apidog, Copilot  
-**Performance Tools**: JMeter, NeoLoad, Web Neoload  
-**CI/CD & DevOps**: Jenkins, TeamCity, GitLab Pipelines, Azure Pipelines  
+## 🛠 Skills
+
+**Languages**: JavaScript, C#, Groovy  
+**Testing Types**: Functional & Non-Functional, Automated & Manual, UI, API, Load, Endurance/Soak, Exploratory  
+**Automation Tools**: RestSharp, NUnit, Selenium WebDriver, Cypress, Mocha, Jest, Chai, Allure, Postman, Newman, Apidog  
+**Performance Tools**: JMeter, NeoLoad, Web NeoLoad  
+**AI & Agentic QA**: Custom AI Agents, AI-Assisted Manual & Automated Testing, GitHub Copilot, Claude Code, LM Studio  
+**CI/CD & DevOps**: Azure DevOps, Azure Pipelines, GitLab Pipelines, Jenkins, TeamCity, Kubernetes  
 **Databases**: PostgreSQL, MS SQL, Oracle DB, Azure Cosmos DB  
-**Cloud & Containers**: Docker, AWS, Azure  
-**Operating Systems**: Linux, Windows  
+**Cloud & Containers**: Docker, Azure (App Service, Service Bus), AWS  
+**Operating Systems**: Linux, Windows
 
-**Additional skills (non-enterprise experience)**: Java, Python, Playwright, K6, InfluxDB, Grafana, Ansible, Proxmox, Cloude Code, LM Studio
+**Additional skills (non-enterprise experience)**: Java, Python, Playwright, k6, InfluxDB, Grafana, Ansible, Proxmox
 
-## 🌍 **Languages**
+## 🌍 Languages
+
 English – B1/B2  
 Polish – B1/B2  
 Belarusian – native  
-Russian – native  
+Russian – native
 
-## 🎓 **Education**
-
-**Belarusian State University of Transport** – Gomel, Belarus  
-*(September, 1995 – July, 2000)*  
-**Qualification**: Industrial and Civil Engineering  
-**Degree**: Civil Engineer  
+## 🎓 Education
 
 **Belarusian State University of Informatics and Radioelectronics** – Minsk, Belarus  
-*(September, 2016 – January, 2018)*  
+*(September 2016 – January 2018)*  
 **Qualification**: Software Information Technology  
 **Degree**: Software Engineer
 
+**Belarusian State University of Transport** – Gomel, Belarus  
+*(September 1995 – July 2000)*  
+**Qualification**: Industrial and Civil Engineering  
+**Degree**: Civil Engineer
