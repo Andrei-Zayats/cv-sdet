@@ -1,9 +1,8 @@
 services:
   mkdocs:
-    image: squidfunk/mkdocs-material
+    image: squidfunk/mkdocs-material:9.8.1
     container_name: cv-sdet
     ports:
       - 8000:8000
     volumes:
       - .:/docs
-    restart: unless-stopped
