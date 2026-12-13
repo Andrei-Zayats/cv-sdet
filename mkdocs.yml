@@ -3,9 +3,6 @@ site_description: CV and portfolio of Andrei Zayats — SDET, Automation QA, and
 site_author: Andrei Zayats
 site_url: https://andrei-zayats.github.io/cv-sdet/
 
-repo_url: https://github.com/Andrei-Zayats/cv-sdet
-repo_name: cv-sdet
-
 copyright: Copyright &copy; 2025-2026 Andrei Zayats
 
 extra_css:
@@ -63,5 +60,5 @@ extra:
 
 nav:
   - Profile: index.md
-  - Experience: experience.md
-  - About: about.md
+  - Work Experience: experience.md
+  - Certifications & Projects: about.md

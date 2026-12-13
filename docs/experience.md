@@ -1,111 +1,32 @@
 # 💼 Work Experience
-## **Company: GlobalLogic, Lodz, Poland**  
-(May 2025 – until now)  
-**Role:** Automation Quality Assurance Engineer (AQA)  
-**Project description:** Fin tech, Medical Insurance system  
-**Responsibilities:**  
-- Improve QA and the test approach with the team  
-- Improve and support CI/CD process  
-- Involvement in requirements, user story and acceptance criteria creation and review  
-- Participating in Sprint Planning and driving the quality aspect  
-- Test preparation, including, creating and reviewing test cases and the creation of manual
-and automation scripts (API)  
-- Test execution and support, including exploratory, manual and automated tests on CI/CD  
-- Test documentations create and update  
-- Performance tests preparation, running and analysis of results  
-- Manual testing  
-- Working with other QA Engineers and Engineers  
 
-**Technologies:** C#, Restsharp, .Net Core, Copilot, Jmeter, Groove, Postman, Apidog, Azure DevOps, 
-Azure Cosmos DB, Azure App Service, Azure Service Bus, Azure Pipelines 
+## **GlobalLogic, Lodz, Poland**
+*(August 2022 – Present)*  
+**Role:** Software Development Engineer in Test (SDET), Performance Test Engineer, Automation QA Engineer (AQA)  
+**Project:** FinTech, E-commerce (Payment System, Insurance System)  
+
+**Key Impact & Responsibilities:**
+
+- Built and applied custom AI agents and AI coding assistants (GitHub Copilot, Claude Code) across the QA workflow—accelerating automated test script authoring and supporting test design and manual testing.
+- Reduced regression testing time by expanding automated API and UI test coverage (C#, RestSharp, .NET Core; JavaScript, Cypress) and integrating/maintaining test execution in Azure Pipelines CI/CD on Kubernetes.
+- Designed, executed, and analyzed load and endurance performance tests for high-load workflows using NeoLoad, Web NeoLoad, JMeter, Groovy, JavaScript, and Python; validated integrations with Azure Cosmos DB, Azure App Service, Azure Service Bus, PostgreSQL, and Oracle DB.
+- Improved QA processes, created and reviewed manual test cases, executed exploratory and functional manual testing, and maintained test documentation.
+- Participated in sprint planning, reviewed requirements, user stories, and acceptance criteria from functional and non-functional perspectives, and supported fellow AQA engineers alongside BAs and Product Owners.
+
+**Technologies:** C#, RestSharp, .NET Core, JavaScript, Cypress, Python, GitHub Copilot, Claude Code, Custom AI Agents, NeoLoad, Web NeoLoad, JMeter, Groovy, Postman, Apidog, Azure DevOps, Azure Pipelines, Kubernetes, Azure Cosmos DB, Azure App Service, Azure Service Bus, PostgreSQL, Oracle DB
 
 ---
 
-## **Company: GlobalLogic, Lodz, Poland**  
-(Feb 2023 - Apr 2025) (over 2 years)  
-**Role:** Performance Test Engineer  
-**Project description:** Fin tech, Payment system  
-**Responsibilities:**  
-- Performance tests preparation, running and analysis of results  
-- Involvement in requirements, user story and acceptance criteria creation and review  
-- Participating in Sprint Planning  
-- Manual testing  
-- Working with other QA Engineers and Engineers  
+## **Godel Technologies, Minsk, Belarus / Lodz, Poland**
+*(January 2018 – July 2022 · over 4 years)*  
+**Role:** Software Development Engineer in Test (SDET), Automation Quality Assurance Engineer (AQA)  
+**Project:** E-commerce (Logistics and Freight Transportation System, Customer Relationship Management System, Employee Search System)  
 
-**Technologies:** NeoLoad, Web NeoLoad, JavaScript, Python, PostgreSQL DB, Oracle DB, Kubernetes  
+**Key Impact & Responsibilities:**
 
----
+- Built automated UI and API test suites across multiple projects using C# / .NET (Selenium WebDriver), JavaScript (Cypress, Mocha, Chai, Allure), Postman, and Newman—significantly reducing manual regression effort.
+- Prepared, executed, and analyzed load and performance tests using JMeter and Groovy in Docker and AWS environments.
+- Established QA processes and test strategies, and integrated/maintained automated test runs in CI/CD pipelines (Azure DevOps, Azure Pipelines, GitLab Pipelines, TeamCity) across Azure App Service, Azure Cosmos DB, MS SQL, and PostgreSQL.
+- Created and reviewed manual test cases and acceptance criteria, executed exploratory and functional testing, maintained test documentation, collaborated with BAs and Product Owners during sprint planning, and mentored AQA teammates.
 
-## **Company: GlobalLogic, Lodz, Poland**  
-(Aug 2022 - Jan 2023) (6 months)  
-**Role:** Automation Quality Assurance Engineer (AQA)  
-**Project description:** E-commerce, logistics and freight transportation system  
-**Responsibilities:**  
-- Improve QA and the test approach with the team  
-- Improve and support CI/CD process  
-- Involvement in requirements, user story and acceptance criteria creation and review  
-- Participating in Sprint Planning and driving the quality aspect  
-- Test preparation, including, creating and reviewing test cases and the creation of manual and automation scripts  
-- Test execution and support, including exploratory, manual and automated tests on CI/CD  
-- Test documentations create and update  
-- Supporting other Automation QA Engineers team members  
-- Working with other QA Engineers, Engineers, Business Analysts, Product owners  
-
-**Technologies:** JavaScript, Cypress, Azure DevOps, Azure Pipelines, Kubernetes  
-
----
-
-## **Company: Godel Technologies, Lodz, Poland**  
-(Jan 2022 - Jul 2022) (7 months)  
-**Role:** Software Development Engineer in Test (SDET)  
-**Project description:** E-commerce, logistics and freight transportation system  
-**Responsibilities:**  
-- Setup QA and the test approach with the team  
-- Setup and support CI/CD process  
-- Involvement in requirements, user story and acceptance criteria creation and review  
-- Participating in Sprint Planning and driving the quality aspect  
-- Test preparation, including, creating and reviewing test cases and the creation of manual and automation scripts  
-- Test execution and support, including exploratory, manual and automated tests on CI/CD  
-- Test documentations create and update  
-- Supporting other Automation QA Engineers team members  
-- Working with other QA Engineers, Engineers, Business Analysts, Product owners  
-
-**Technologies:** JavaScript, Cypress, Postman, Newman, Azure DevOps, Azure Cosmos DB,
-Azure App Service, Azure Pipelines  
-
----
-
-## **Company: Godel Technologies, Lodz, Poland**  
-(May 2021 - Dec 2021) (8 months)  
-**Role:** Software Development Engineer in Test (SDET)  
-**Project description:** E-commerce, CRM system  
-**Responsibilities:**  
-- Driving QA and the test approach with the team  
-- Improve and support CI/CD process  
-- Involvement in requirements, user story and acceptance criteria creation and review  
-- Participating in Sprint Planning and driving the quality aspect  
-- Test preparation, including, reviewing test cases and creation automation scripts  
-- Test execution and automated tests on CI/CD  
-- Test documentations update  
-- Supporting other Automation QA Engineers team members  
-- Working with other QA Engineers, Engineers, Business Analysts, Product owners  
-
-**Technologies:** JavaScript, Mocha, Chai, Allure, GitLab, GitLab Pipelines, PostgreSQL DB,
-Azure DevOps  
-
----
-
-## **Company: Godel Technologies, Minsk, Belarus**  
-(Jan 2018 - Apr 2021) (over 3 years)  
-**Role:** Automation Quality Assurance Engineer (AQA)  
-**Project description:** E-commerce, employee search system  
-**Responsibilities:**  
-- Driving QA and the test approach with the team  
-- Setup and support CI/CD process  
-- Test preparation, including, creating and reviewing test cases and the creation of manual and automation scripts  
-- Load tests and performance tests preparation, running and analysis of results  
-- Test execution and support, including exploratory, manual and automated tests on CI/CD  
-- Test documentations update  
-
-**Technologies:** C#, Selenium Web Driver, .Net, Jmeter, Groove, TeamCity, AWS, MS SQL
-DB, Cosmos DB, Docker  
+**Technologies:** C#, .NET, Selenium WebDriver, JavaScript, Cypress, Mocha, Chai, Allure, Postman, Newman, JMeter, Groovy, Azure DevOps, Azure Pipelines, GitLab, GitLab Pipelines, TeamCity, Azure App Service, Azure Cosmos DB, MS SQL, PostgreSQL, AWS, Docker
