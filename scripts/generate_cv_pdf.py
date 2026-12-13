@@ -1,6 +1,7 @@
 """Generate docs/SDET_Andrei_Zayats.pdf from the CV Markdown sources."""
 
 from pathlib import Path
+import base64
 import re
 import subprocess
 import tempfile
@@ -11,6 +12,7 @@ import markdown
 ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 OUTPUT_PDF = DOCS_DIR / "SDET_Andrei_Zayats.pdf"
+QR_CODE_PATH = ROOT / "qr-code" / "qr-code.png"
 SITE_URL = "https://andrei-zayats.github.io/cv-sdet/"
 
 EMOJI_REPLACEMENTS = {
@@ -21,7 +23,7 @@ EMOJI_REPLACEMENTS = {
     "🔗 ": "",
     "🎯 ": "",
     "💡 ": "",
-    "🛠 ": "",
+    "🛠️ ": "",
     "🌍 ": "",
     "🎓 ": "",
     "💼 ": "",
@@ -37,12 +39,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <style>
   @page {{
     size: A4;
-    margin: 0.78cm 1.1cm;
+    margin: 0.62cm 1.05cm;
   }}
   body {{
     font-family: "Noto Sans", "Liberation Sans", sans-serif;
-    font-size: 8.3pt;
-    line-height: 1.25;
+    font-size: 8.15pt;
+    line-height: 1.19;
     color: #1f2937;
     margin: 0;
   }}
@@ -65,36 +67,65 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     border-bottom: 0.75pt solid #cbd5e1;
     padding-bottom: 1.5pt;
   }}
-  h2.job-heading,
-  h2.job-heading-break {{
+  h2.job-heading {{
     font-size: 9.5pt;
     color: #0f172a;
     margin: 3pt 0 1pt 0;
-  }}
-  h2.job-heading-break {{
-    page-break-before: always;
   }}
   p {{
     margin: 0 0 2pt 0;
   }}
   ul {{
-    margin: 1pt 0 2.5pt 0;
+    margin: 1pt 0 2pt 0;
     padding-left: 13pt;
   }}
   li {{
-    margin-bottom: 0.5pt;
+    margin-bottom: 0.4pt;
   }}
   a {{
     color: #00796b;
     text-decoration: none;
   }}
-  hr {{
-    border: none;
-    border-top: 0.75pt solid #e2e8f0;
-    margin: 2.5pt 0;
+  table.job-divider {{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4pt 0 2pt 0;
+  }}
+  table.job-divider td {{
+    border-top: 0.75pt solid #cbd5e1;
+    font-size: 1pt;
+    line-height: 1pt;
+    padding: 0;
   }}
   .job-entry {{
-    margin-bottom: 1.5pt;
+    margin-bottom: 1pt;
+  }}
+  table.contact-table {{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 2pt 0;
+  }}
+  td.contact-info {{
+    width: 84%;
+    vertical-align: top;
+    padding: 0;
+  }}
+  td.contact-info p {{
+    margin: 0;
+  }}
+  td.contact-qr {{
+    width: 16%;
+    vertical-align: top;
+    text-align: center;
+    padding: 0 0 0 8pt;
+  }}
+  td.contact-qr img {{
+    display: block;
+    margin: 0 auto 1.5pt auto;
+  }}
+  .qr-caption {{
+    font-size: 6.8pt;
+    color: #475569;
   }}
 </style>
 </head>
@@ -118,7 +149,7 @@ def clean_markdown(text: str) -> str:
 
 
 def prepare_index_html(index_md: str) -> str:
-    """Convert index.md into HTML with full contact URLs for print/PDF."""
+    """Convert index.md into HTML with full contact URLs and QR code for print/PDF."""
     cleaned = clean_markdown(index_md)
     cleaned = re.sub(
         r"\[LinkedIn\]\((https://[^)]+)\)",
@@ -131,7 +162,27 @@ def prepare_index_html(index_md: str) -> str:
         cleaned,
     )
     html = markdown.markdown(cleaned, extensions=["sane_lists"])
-    return html.replace("<h2>", '<h2 class="section-heading">')
+    html = html.replace("<h2>", '<h2 class="section-heading">')
+
+    if QR_CODE_PATH.is_file():
+        qr_b64 = base64.b64encode(QR_CODE_PATH.read_bytes()).decode("ascii")
+        qr_cell = (
+            f'<td class="contact-qr" width="18%" align="right">'
+            f'<table cellpadding="0" cellspacing="0" border="0" align="right"><tr><td align="center">'
+            f'<img src="data:image/png;base64,{qr_b64}" alt="CV Website QR Code" width="84" height="84">'
+            f'<div class="qr-caption">Online CV</div>'
+            f"</td></tr></table>"
+            f"</td>"
+        )
+        html = re.sub(
+            r"(</h1>\s*)(<p>.*?</p>)",
+            rf'\1<table class="contact-table" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="contact-info" width="82%">\2</td>{qr_cell}</tr></table>',
+            html,
+            count=1,
+            flags=re.DOTALL,
+        )
+
+    return html
 
 
 def prepare_experience_html(exp_md: str) -> str:
@@ -143,8 +194,7 @@ def prepare_experience_html(exp_md: str) -> str:
     job_blocks = []
     for index, part in enumerate(parts):
         html = markdown.markdown(part, extensions=["sane_lists"])
-        heading_class = "job-heading-break" if index == 3 else "job-heading"
-        html = html.replace("<h2>", f'<h2 class="{heading_class}">')
+        html = html.replace("<h2>", '<h2 class="job-heading">')
         if index == 0 and html.startswith("<h1>"):
             heading, _, rest = html.partition("</h1>")
             header_html = heading.replace("<h1>", '<h1 class="section-break">') + "</h1>"
@@ -153,12 +203,8 @@ def prepare_experience_html(exp_md: str) -> str:
         else:
             job_blocks.append(f'<div class="job-entry">{html}</div>')
 
-    joined = []
-    for index, block in enumerate(job_blocks):
-        if index > 0 and index != 3:
-            joined.append("<hr>")
-        joined.append(block)
-    return header_html + "\n" + "\n".join(joined)
+    divider = '<table class="job-divider" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td>&nbsp;</td></tr></table>'
+    return header_html + "\n" + f"\n{divider}\n".join(job_blocks)
 
 
 def prepare_about_html(about_md: str) -> str:

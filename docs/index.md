@@ -22,24 +22,24 @@ Software Development Engineer in Test (SDET) and QA Automation Engineer with **o
 
 Experienced in **AI-assisted QA workflows**—building custom AI agents and applying AI tools to accelerate test case design, manual and exploratory testing, and automated test development. Solid background in Linux and Windows environments, containerization, and cloud platforms (Azure, AWS).
 
-## 🛠 Skills
+## 🛠️ Skills
 
 **Languages**: JavaScript, C#, Groovy  
 **Testing Types**: Functional & Non-Functional, Automated & Manual, UI, API, Load, Endurance/Soak, Exploratory  
 **Automation Tools**: RestSharp, NUnit, Selenium WebDriver, Cypress, Mocha, Jest, Chai, Allure, Postman, Newman, Apidog  
 **Performance Tools**: JMeter, NeoLoad, Web NeoLoad  
-**AI & Agentic QA**: Custom AI Agents, AI-Assisted Manual & Automated Testing, GitHub Copilot, Claude Code, LM Studio  
+**AI & Agentic QA**: Custom AI Agents, AI-Assisted Manual & Automated Testing, GitHub Copilot  
 **CI/CD & DevOps**: Azure DevOps, Azure Pipelines, GitLab Pipelines, Jenkins, TeamCity, Kubernetes  
 **Databases**: PostgreSQL, MS SQL, Oracle DB, Azure Cosmos DB  
 **Cloud & Containers**: Docker, Azure (App Service, Service Bus), AWS  
 **Operating Systems**: Linux, Windows
 
-**Additional skills (non-enterprise experience)**: Java, Python, Playwright, k6, InfluxDB, Grafana, Ansible, Proxmox
+**Additional skills (non-enterprise experience)**: Java, Python, Playwright, k6, InfluxDB, Grafana, Ansible, Proxmox, LM Studio, Claude Code, Antigravity
 
 ## 🌍 Languages
 
 English – B1/B2  
-Polish – B1/B2  
+Polish – B1/B2 (Official State Certificate – B1)  
 Belarusian – native  
 Russian – native
 
